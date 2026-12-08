@@ -19,7 +19,7 @@
     <header>
 
         <div class="logo">
-            Anette Bakery & Decor
+            Welcome to Anette Bakery & Decor!
         </div>
 
         <nav>
@@ -106,35 +106,149 @@
     </section>
 
 
-    <!-- GALLERY SECTION -->
+   <!-- GALLERY SECTION -->
 
     <section id="gallery">
 
-        <h2>Our Gallery</h2>
+        <h2>Our Beautiful Creations</h2>
 
-        <p>Explore some of our beautiful creations.</p>
+        <p class="gallery-description">
+        Take a look at some of our beautiful decorations,
+        delicious cakes and freshly prepared treats.
+        </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/decoration.jpg" alt="Event Decoration">
+            <h3>Event Decoration</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/birthday-cake.jpg" alt="Birthday Cake">
+            <h3>Birthday Cakes</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/anniversary-cake.jpg" alt="Anniversary Cake">
+            <h3>Anniversary Cakes</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/doughnuts.jpg" alt="Fresh Doughnuts">
+            <h3>Delicious Doughnuts</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/chips.jpg" alt="Fresh Chips">
+            <h3>Chips</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/funeral-flowers.jpg" alt="Funeral Flowers">
+            <h3>Funeral Flowers</h3>
+        </div>
+
+    </div>
 
     </section>
-
 
     <!-- CONTACT SECTION -->
 
     <section id="contact">
 
-        <h2>Contact Us</h2>
+        <h2>Place Your Order</h2>
 
-        <p>Let us make your special occasion memorable.</p>
+         <p>
+        We would love to hear from you.
+        Fill in the form below to place your order.
+        </p>
+
+    <form id="order-form">
+
+        <!-- CUSTOMER NAME -->
+
+        <label for="customer-name">Your Name</label>
+
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter your full name"
+            required
+        >
+
+
+        <!-- PHONE NUMBER -->
+
+        <label for="customer-phone">Phone Number</label>
+
+        <input
+            type="tel"
+            id="customer-phone"
+            placeholder="Enter your phone number"
+            required
+        >
+
+
+        <!-- SERVICE SELECTION -->
+
+        <label for="service">Select a Service</label>
+
+        <select id="service" required>
+
+            <option value="">Choose a service</option>
+
+            <option value="Event Decoration">Event Decoration</option>
+
+            <option value="Birthday Cake">Birthday Cake</option>
+
+            <option value="Anniversary Cake">Anniversary Cake</option>
+
+            <option value="Doughnuts">Doughnuts</option>
+
+            <option value="Chips">Chips</option>
+
+            <option value="Funeral Flowers">Funeral Flowers</option>
+
+        </select>
+
+
+        <!-- ORDER DESCRIPTION -->
+
+        <label for="order-details">Describe Your Order</label>
+
+        <textarea
+            id="order-details"
+            rows="5"
+            placeholder="Tell us what you would like..."
+            required
+        ></textarea>
+
+
+        <!-- SUBMIT BUTTON -->
+
+        <button type="submit" class="whatsapp-btn">
+
+            Send Order on WhatsApp
+
+        </button>
+
+    </form>
 
     </section>
 
 
+    
+    
+
     <!-- FOOTER -->
 
+    
+    <section id="year">
     <footer>
-
         <p>&copy; 2026 Elegant Events. All Rights Reserved.</p>
-
     </footer>
+    </section>
 
 
     <script src="script.js"></script>
