@@ -174,14 +174,12 @@ section h2 {
 
 
 /* FOOTER */
-
-#year p {
+footer {
     background-color: #333;
     color: white;
     text-align: center;
     padding: 25px;
 }
-
 
 /* MOBILE RESPONSIVENESS */
 
