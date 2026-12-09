@@ -82,5 +82,45 @@ Order details: ${orderDetails}`;
     window.open(whatsappURL, "_blank");
 
 });
+//Automatic Update Year//
+const year = new Date().getFullYear();
+document.getElementById("current year").textContent = year;
 
-document.getElementById("year").textContent = new Date().getFullYear()
+// MOBILE MENU FUNCTIONALITY
+
+console.log("Anette Bakery menu script is running!");
+
+const menuToggle = document.getElementById("menu-toggle");
+
+const mainNav = document.getElementById("main-nav");
+
+
+if (menuToggle && mainNav) {
+
+    menuToggle.addEventListener("click", function() {
+
+        const menuOpened = mainNav.classList.toggle("active");
+
+        console.log("Menu opened:", menuOpened);
+
+    });
+
+    // CLOSE MENU WHEN A LINK IS CLICKED
+
+    const mobileNavLinks = mainNav.querySelectorAll("a");
+
+    mobileNavLinks.forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            mainNav.classList.remove("active");
+
+        });
+
+    });
+
+} else {
+
+    console.log("Menu button or navigation was not found!");
+
+}

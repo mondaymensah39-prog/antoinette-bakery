@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 /* GENERAL SETTINGS */
 
 * {
@@ -355,5 +359,74 @@ footer {
     font-size: 16px;
 
     margin-top: 15px;
+
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+
+    display: none;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    border: none;
+
+    background: none;
+
+    cursor: pointer;
+
+}
+
+.menu-toggle span {
+
+    width: 27px;
+
+    height: 3px;
+
+    background-color: #a65d57;
+
+    border-radius: 5px;
+
+}
+
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    header nav.active {
+        display: block;
+    }
+
+    header nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
 
 }
