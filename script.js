@@ -88,7 +88,6 @@ document.getElementById("current year").textContent = year;
 
 // MOBILE MENU FUNCTIONALITY
 
-console.log("Anette Bakery menu script is running!");
 
 const menuToggle = document.getElementById("menu-toggle");
 
