@@ -83,6 +83,7 @@ Order details: ${orderDetails}`;
 
 });
 //Automatic Update Year//
+
 const year = new Date().getFullYear();
 document.getElementById("current year").textContent = year;
 
@@ -123,3 +124,49 @@ if (menuToggle && mainNav) {
     console.log("Menu button or navigation was not found!");
 
 }
+
+// AUTOMATIC IMAGE SLIDESHOW FUNCTION
+
+function startAutoSlideshow(containerSelector, slideSelector) {
+
+    const slideshow = document.querySelector(containerSelector);
+
+    if (!slideshow) return;
+
+    const slides = slideshow.querySelectorAll(slideSelector);
+
+    if (slides.length < 2) return;
+
+    let currentIndex = 0;
+
+
+    setInterval(function() {
+
+        // HIDE THE CURRENT IMAGE
+
+        slides[currentIndex].classList.remove("active");
+
+
+        // MOVE TO THE NEXT IMAGE
+
+        currentIndex = (currentIndex + 1) % slides.length;
+
+
+        // SHOW THE NEXT IMAGE
+
+        slides[currentIndex].classList.add("active");
+
+
+    }, 4000);
+
+}
+
+
+// HOMEPAGE SLIDESHOW
+
+startAutoSlideshow(".hero-slideshow", ".hero-slide");
+
+
+// GALLERY SLIDESHOW
+
+startAutoSlideshow(".gallery-slideshow", ".gallery-slide");

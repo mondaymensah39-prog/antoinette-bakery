@@ -56,8 +56,33 @@
 </header>
 
    <!-- HOME SECTION -->
-
+    
 <section id="home">
+
+    <!-- AUTOMATIC IMAGE SLIDESHOW -->
+
+    <div class="hero-slideshow">
+
+        <img src="images/hero.jpg"
+             class="hero-slide active"
+             alt="Beautiful event decoration">
+
+        <img src="images/decoration.jpg"
+             class="hero-slide"
+             alt="Elegant event decoration">
+
+        <img src="images/birthday-cake.jpg"
+             class="hero-slide"
+             alt="Customized birthday cake">
+
+        <img src="images/anniversary-cake.jpg"
+             class="hero-slide"
+             alt="Anniversary cake">
+
+    </div>
+
+
+    <!-- HOME CONTENT -->
 
     <div class="hero-content">
 
@@ -90,7 +115,6 @@
     </div>
 
 </section>
-
 
     <!-- ABOUT SECTION -->
 
@@ -218,7 +242,7 @@
         <div class="service-card">
 
             <img src="images/meet-pie.jpg"
-                 alt="Anniversary Cake">
+                 alt="Meat pie">
 
             <div class="service-card-content">
 
@@ -317,52 +341,81 @@
 
 </section>
 
-   <!-- GALLERY SECTION -->
+  <!-- GALLERY SECTION -->
 
-    <section id="gallery">
+<section id="gallery">
 
-        <h2>Our Beautiful Creations</h2>
+    <h2>Our Beautiful Creations</h2>
 
-        <p class="gallery-description">
-        Take a look at some of our beautiful decorations,
-        delicious cakes and freshly prepared treats.
-        </p>
+    <p class="gallery-description">
 
-    <div class="gallery-container">
+        Explore our beautiful event decorations,
+        customized cakes and delicious creations.
 
-        <div class="gallery-item">
-            <img src="images/decoration.jpg" alt="Event Decoration">
-            <h3>Event Decoration</h3>
+    </p>
+
+
+    <!-- GALLERY SLIDESHOW -->
+
+    <div class="gallery-slideshow">
+
+        <div class="gallery-slide active">
+
+            <img src="images/decoration.jpg"
+                 alt="Event decoration">
+
+            <h3>Beautiful Event Decorations</h3>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/birthday-cake.jpg" alt="Birthday Cake">
-            <h3>Birthday Cakes</h3>
+        <div class="gallery-slide">
+
+            <img src="images/birthday-cake.jpg"
+                 alt="Birthday cake">
+
+            <h3>Customized Birthday Cakes</h3>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/anniversary-cake.jpg" alt="Anniversary Cake">
+        <div class="gallery-slide">
+
+            <img src="images/anniversary-cake.jpg"
+                 alt="Anniversary cake">
+
             <h3>Anniversary Cakes</h3>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/doughnuts.jpg" alt="Fresh Doughnuts">
+        <div class="gallery-slide">
+
+            <img src="images/Doughnuts.jpg"
+                 alt="Fresh doughnuts">
+
             <h3>Delicious Doughnuts</h3>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/chips.jpg" alt="Fresh Chips">
-            <h3>Chips</h3>
+        <div class="gallery-slide">
+
+            <img src="images/chips1.jpg"
+                 alt="Fresh chips">
+
+            <h3>Freshly Prepared Chips</h3>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/funeral-flowers.jpg" alt="Funeral Flowers">
-            <h3>Funeral Flowers</h3>
+        <div class="gallery-slide">
+
+            <img src="images/funeral-flowers.jpg"
+                 alt="Funeral flowers">
+
+            <h3>Funeral Floral Arrangements</h3>
+
         </div>
 
     </div>
 
-    </section>
+</section>
 
     <!-- CONTACT SECTION -->
 
@@ -448,12 +501,105 @@
 
     </section>
 
-    <!-- FOOTER -->
- 
-   
-    <footer>
-        <p>&copy; <span id="current year"></span> Anette Bakery & Decor. All Rights Reserved.</p>
-    </footer>
+   <!-- WEBSITE FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- BUSINESS INFORMATION -->
+
+        <div class="footer-about">
+
+            <h2>Anette Bakery & Decor</h2>
+
+            <p>
+                We make every occasion special through
+                beautiful event decorations, customized cakes,
+                delicious treats and beautiful floral arrangements.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About Us</a></li>
+
+                <li><a href="#services">Our Services</a></li>
+
+                <li><a href="#gallery">Our Gallery</a></li>
+
+                <li><a href="#contact">Contact Us</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- OUR SERVICES -->
+
+        <div class="footer-column">
+
+            <h3>Our Services</h3>
+
+            <ul>
+
+                <li><a href="#services">Event Decoration</a></li>
+
+                <li><a href="#services">Birthday Cakes</a></li>
+
+                <li><a href="#services">Anniversary Cakes</a></li>
+
+                <li><a href="#services">Doughnuts & Chips</a></li>
+
+                <li><a href="#services">Funeral Flowers</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="footer-column">
+
+            <h3>Get In Touch</h3>
+
+            <p>
+                Have an event or order in mind?
+                We would love to hear from you.
+            </p>
+
+            <a href="#contact" class="footer-contact">
+                Contact Us →
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Anette Bakery & Decor. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
 
     <script src="script.js"></script>
 
