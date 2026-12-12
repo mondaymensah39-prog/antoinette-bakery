@@ -82,11 +82,16 @@ Order details: ${orderDetails}`;
     window.open(whatsappURL, "_blank");
 
 });
-//Automatic Update Year//
 
-const year = new Date().getFullYear();
-document.getElementById("current year").textContent = year;
+// AUTOMATIC COPYRIGHT YEAR
 
+const currentYear = document.getElementById("current-year");
+
+if (currentYear) {
+
+    currentYear.textContent = new Date().getFullYear();
+
+}
 // MOBILE MENU FUNCTIONALITY
 
 
@@ -170,3 +175,52 @@ startAutoSlideshow(".hero-slideshow", ".hero-slide");
 // GALLERY SLIDESHOW
 
 startAutoSlideshow(".gallery-slideshow", ".gallery-slide");
+
+// SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(
+    "#about, #services, #gallery, #contact, .service-card"
+);
+
+
+if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver(
+        function(entries, observer) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("is-visible");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+
+    revealElements.forEach(function(element) {
+
+        element.classList.add("js-reveal");
+
+        revealObserver.observe(element);
+
+    });
+
+} else {
+
+    revealElements.forEach(function(element) {
+
+        element.classList.add("is-visible");
+
+    });
+
+}

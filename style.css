@@ -1024,3 +1024,248 @@ section h2 {
     }
 
 }
+
+/* =================================
+   MOBILE RESPONSIVENESS IMPROVEMENT
+================================= */
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media (max-width: 768px) {
+
+    /* GENERAL SECTIONS */
+
+    section {
+        padding: 60px 6%;
+    }
+
+
+    /* HOMEPAGE */
+
+    #home {
+        min-height: 75vh;
+        padding: 60px 6%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(35px, 7vw, 50px);
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+
+    /* ABOUT SECTION */
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 320px;
+    }
+
+
+    /* SERVICES */
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* GALLERY */
+
+    .gallery-slideshow {
+        width: 100%;
+        height: 320px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 480px) {
+
+    /* HOMEPAGE */
+
+    #home {
+        min-height: 70vh;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    /* HOMEPAGE BUTTONS */
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    /* ABOUT IMAGE */
+
+    .about-image img {
+        height: 260px;
+    }
+
+    /* SERVICES */
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* GALLERY */
+
+    .gallery-slideshow {
+        height: 260px;
+    }
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* SCROLL ANIMATIONS */
+
+.js-reveal {
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+
+}
+
+.js-reveal.is-visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* REDUCED MOTION FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .js-reveal {
+
+        opacity: 1;
+
+        transform: none;
+
+        transition: none;
+
+    }
+
+}
+
+/* PROFESSIONAL BUTTON HOVER EFFECTS */
+
+.btn,
+.btn-secondary,
+.whatsapp-btn {
+
+    transition: all 0.3s ease;
+
+}
+
+
+.btn:hover,
+.whatsapp-btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+
+.btn-secondary:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* KEYBOARD FOCUS EFFECT */
+
+.btn:focus-visible,
+.btn-secondary:focus-visible,
+.whatsapp-btn:focus-visible {
+
+    outline: 3px solid #f5c6a5;
+
+    outline-offset: 4px;
+
+}
+
+/* IMPROVED WEBSITE TYPOGRAPHY */
+
+body {
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+}
+
+
+h1,
+h2,
+h3 {
+
+    font-family: Georgia, serif;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+p {
+
+    line-height: 1.8;
+
+}
+
+/* HEADING SPACING */
+
+section h2 {
+
+    line-height: 1.3;
+
+}
+
+/* LINKS AND BUTTONS */
+
+a,
+button {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
