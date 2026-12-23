@@ -179,7 +179,7 @@ startAutoSlideshow(".gallery-slideshow", ".gallery-slide");
 // SCROLL REVEAL ANIMATION
 
 const revealElements = document.querySelectorAll(
-    "#about, #services, #gallery, #contact, .service-card"
+    "#about, #meet-ceo, #services, #gallery, #contact, .service-card"
 );
 
 
@@ -220,6 +220,45 @@ if ("IntersectionObserver" in window) {
     revealElements.forEach(function(element) {
 
         element.classList.add("is-visible");
+
+    });
+
+}
+
+// BACK TO TOP FUNCTIONALITY
+
+const backToTopButton = document.getElementById("back-to-top");
+
+if (backToTopButton) {
+
+    // SHOW BUTTON WHEN VISITOR SCROLLS DOWN
+
+    window.addEventListener("scroll", function() {
+
+        if (window.scrollY > 300) {
+
+            backToTopButton.classList.add("show");
+
+        } else {
+
+            backToTopButton.classList.remove("show");
+
+        }
+
+    });
+
+
+    // TAKE VISITOR BACK TO THE TOP
+
+    backToTopButton.addEventListener("click", function() {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
 
     });
 
