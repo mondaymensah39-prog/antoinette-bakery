@@ -37,6 +37,30 @@ header {
     color: #a65d57;
 }
 
+/* WEBSITE LOGO */
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 480px) {
+
+    .logo img {
+        width: 120px;
+        height: 55px;
+    }
+
+}
+
 nav ul {
     display: flex;
     list-style: none;
